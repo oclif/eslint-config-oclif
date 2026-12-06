@@ -1,3 +1,12 @@
+## [7.1.11](https://github.com/oclif/eslint-config-oclif/compare/7.1.10...7.1.11) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([f7bc23d](https://github.com/oclif/eslint-config-oclif/commit/f7bc23dd07a416ffad0bc277561b863c03647b11))
+
+
+
 ## [7.1.10](https://github.com/oclif/eslint-config-oclif/compare/7.1.9...7.1.10) (2026-10-09)
 
 
