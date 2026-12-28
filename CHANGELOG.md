@@ -1,3 +1,12 @@
+## [7.1.12](https://github.com/oclif/eslint-config-oclif/compare/7.1.11...7.1.12) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 7.8.5 to 7.8.6 ([47bf62e](https://github.com/oclif/eslint-config-oclif/commit/47bf62ea0d24a81b8ec5a340e4f7afe760a1da2c))
+
+
+
 ## [7.1.11](https://github.com/oclif/eslint-config-oclif/compare/7.1.10...7.1.11) (2026-12-06)
 
 
